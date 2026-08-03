@@ -61,9 +61,9 @@ export default function App() {
         <button type="submit">Add</button>
       </form>
 
-      {loading && <p>Duke ngarkuar...</p>}
-      {error && <p className="error">Gabim: {error}</p>}
-      {!loading && !error && tasks.length === 0 && <p>S'ka asnjë task.</p>}
+      {loading && <p>Loading...</p>}
+      {error && <p className="error">gabim: {error}</p>}
+      {!loading && !error && tasks.length === 0 && <p>nuk ka asnjë task.</p>}
 
       {tasks.map((task) => (
         <TaskItem
